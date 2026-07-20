@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Joran Casting Shimano",
+    "category": "joran",
+    "image": "/images/joran.webp",
+    "icon": "FishingRod",
+    "description": "Joran casting berkualitas tinggi dengan material kuat dan ringan."
+  },
+  {
+    "id": 2,
+    "title": "Reel Spinning Daiwa",
+    "category": "reel",
+    "image": "/images/reel.webp",
+    "icon": "CircleDot",
+    "description": "Performa halus dan kuat untuk tarikan ikan lebih maksimal."
+  },
+  {
+    "id": 3,
+    "title": "Senar PE Duraking",
+    "category": "senar",
+    "image": "/images/senar.webp",
+    "icon": "Package",
+    "description": "Senar PE dengan kekuatan tinggi dan diameter lebih kecil."
+  },
+  {
+    "id": 4,
+    "title": "Umpan Minow",
+    "category": "umpan",
+    "image": "/images/lure.webp",
+    "icon": "Fish",
+    "description": "Umpan imitasi dengan gerakan alami untuk berbagai jenis ikan."
+  },
+  {
+    "id": 5,
+    "title": "Kail Owner",
+    "category": "aksesoris",
+    "image": "/images/kail.webp",
+    "icon": "ShoppingBag",
+    "description": "Kail tajam, kuat, dan tahan karat untuk hasil pancingan terbaik."
+  },
+  {
+    "id": 6,
+    "title": "Pelampung Pancing",
+    "category": "aksesoris",
+    "image": "/images/pelampung.webp",
+    "icon": "ShoppingBag",
+    "description": "Pelampung berkualitas untuk akurasi dan sensitivitas tinggi."
+  },
+  {
+    "id": 7,
+    "title": "Aksesoris Pancing",
+    "category": "aksesoris",
+    "image": "/images/box.webp",
+    "icon": "ShoppingBag",
+    "description": "Berbagai perlengkapan pendukung untuk aktivitas memancing Anda."
+  },
+  {
+    "id": 8,
+    "title": "Tas Pancing",
+    "category": "tas-pancing",
+    "image": "/images/bag.webp",
+    "icon": "Briefcase",
+    "description": "Tas pancing multifungsi dengan desain kuat dan nyaman."
+  }
+]

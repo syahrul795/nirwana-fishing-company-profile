@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deepNavy: #0f172a; /* navbar, footer, heading/judul, background section gelap, card premium, text utama */
+  --color-oceanBlue: #0ea5e9; /* button utama, link aktif, icon, accent section, CTA (Call To Action) */
+  --color-skyBlue: #38bdf8; /* hover button, hover card, glow effect, badge, highlight, garis dekorasi */
+  --color-whiteSmoke: #f8fafc; /* background website, section terang, card, input form */
+  --color-softGray: #64748b; /* deskripsi, subtitle, text kecil, placeholder, border soft */
+}
+@layer base {
+  body {
+    @apply select-none;
+  }
+  button,
+  a {
+    @apply cursor-pointer;
+  }
+  input {
+    @apply border-none outline-none;
+  }
+}
+@layer components {
+  /* global */
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  /* navbar */
+  .nav-layout {
+    @apply h-screen md:h-auto w-1/2 md:w-auto fixed md:static top-0 right-0 translate-y-16 md:translate-y-0 bg-deepNavy md:bg-transparent transition-all duration-300 z-50;
+  }
+  .nav-link {
+    @apply relative text-sm md:text-base font-medium text-whiteSmoke hover:text-oceanBlue transition-colors duration-300;
+  }
+  .nav-link::after {
+    @apply content-[''] absolute left-1/2 -bottom-1 -translate-x-1/2 h-0.5 w-0 bg-oceanBlue transition-all duration-300;
+  }
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+  .nav-link.active {
+    @apply text-oceanBlue;
+  }
+  .nav-link.active::after {
+    @apply content-[''] absolute left-1/2 -bottom-1 -translate-x-1/2 h-0.5 w-full bg-oceanBlue;
+  }
+  /* hero-home */
+  .buttonFirst {
+    @apply bg-oceanBlue hover:bg-skyBlue text-whiteSmoke py-4 px-8 font-semibold rounded-xl transition;
+  }
+  .buttonSecond {
+    @apply border border-whiteSmoke hover:bg-whiteSmoke text-whiteSmoke hover:text-deepNavy py-4 px-8 font-semibold rounded-xl transition;
+  }
+  /* about-home */
+  .buttonDetail {
+    @apply w-fit flex items-center gap-4 py-2 px-4 rounded-full font-semibold bg-oceanBlue hover:bg-skyBlue text-whiteSmoke mt-4 transition;
+  }
+  /* product-home */
+  .buttonProduct {
+    @apply w-full flex items-center  justify-center gap-2 pt-4 font-semibold text-oceanBlue hover:text-skyBlue transition;
+  }
+  /* brand-home */
+  .brandPagination {
+    @apply flex items-center justify-center mt-8;
+  }
+  .brandPagination .swiper-pagination-bullet {
+    @apply bg-oceanBlue! w-6! h-1! rounded-md!;
+  }
+  /* gallery-home */
+  .galleryPagination {
+    @apply flex items-center justify-center mt-8;
+  }
+  .galleryPagination .swiper-pagination-bullet {
+    @apply w-6! h-1! rounded-md!;
+  }
+  .title-gallery::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 25%;
+    height: 2px;
+    background-color: var(--color-oceanBlue);
+  }
+  /* testimoni-home */
+  .testimoniPagination {
+    @apply flex items-center justify-center mt-8;
+  }
+  .testimoniPagination .swiper-pagination-bullet {
+    @apply bg-oceanBlue! w-6! h-1! rounded-md!;
+  }
+  /* contact-home */
+  .title-contact::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -14px;
+    width: 10%;
+    height: 2px;
+    background-color: var(--color-oceanBlue);
+  }
+  .desc-contact::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    transform: translateX(-18px);
+    width: 1px;
+    height: 100%;
+    background-color: var(--color-oceanBlue);
+  }
+  /* footer */
+  .title-footer::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    transform: translateX(2px);
+    bottom: -14px;
+    width: 12%;
+    height: 2px;
+    background-color: var(--color-oceanBlue);
+  }
+  .logo-footer::after,
+  .logo-footer::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 100px;
+    height: 1px;
+    background-color: var(--color-oceanBlue);
+  }
+  .logo-footer::after {
+    left: 60px;
+  }
+  .logo-footer::before {
+    right: 60px;
+  }
+  /* team-about */
+   .teamPagination {
+    @apply flex items-center justify-center mt-8;
+  }
+  .teamPagination .swiper-pagination-bullet {
+    @apply bg-oceanBlue! w-6! h-1! rounded-md!;
+  }
+  /* information-contact */
+  .title-information::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 7%;
+    height: 2px;
+    background-color: var(--color-oceanBlue);
+  }
+  /* infoSupport-contact */
+  .title-infoSupport::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 7%;
+    height: 2px;
+    background-color: var(--color-oceanBlue);
+  }
+  /* social-contact */
+  .btn-follow {
+    @apply w-full bg-linear-to-r flex items-center justify-center gap-4 p-2 rounded-md text-whiteSmoke border;
+  }
+}
